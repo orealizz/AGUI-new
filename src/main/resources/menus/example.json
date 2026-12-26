@@ -1,0 +1,36 @@
+{
+  "title": "<#fff000>FUNTIME MENUS EXAMPLE",
+  "rows": 3,
+  "pattern": [
+    "XXXXXXXXX",
+    "XAAAAAAAX",
+    "xxxxxxxxx"
+  ],
+  "nodes": {
+    "X": {
+      "name": "<gold>express/machinist",
+      "lore": [
+        "Нажмите, чтобы открыть меню"
+      ],
+      "material": "CHEST"
+    },
+    "A": {
+      "template": "warp",
+      "arguments": {
+        "warpName": "Зачаровалка"
+      }
+    }
+  },
+  "metadata": {
+    "menuId": "testers"
+  },
+  "templates": {
+    "warp": {
+      "name": "<#FFFF00>$warpName",
+      "lore": [
+        "Нажмите, чтобы телепортироваться."
+      ],
+      "material": "MINECART"
+    }
+  }
+}

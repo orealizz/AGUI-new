@@ -1,0 +1,5 @@
+name: MenuCompare
+version: '1'
+main: bench.Compare
+api-version: '26.3'
+depend: [AdrenalinGUI,BMenu]

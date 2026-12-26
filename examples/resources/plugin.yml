@@ -1,0 +1,8 @@
+name: AdrenalinGUITest
+version: '1.0'
+main: su.funtime.menu.FunMenu
+api-version: '26.3'
+depend: [FunLibrary, AdrenalinGUI]
+permissions:
+  agui.test:
+    default: op

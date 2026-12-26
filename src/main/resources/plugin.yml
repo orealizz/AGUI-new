@@ -1,0 +1,13 @@
+name: AdrenalinGUI
+version: '${project.version}'
+main: su.funtime.agui.AdrenalinGUI
+api-version: '26.3'
+depend: [FunLibrary]
+softdepend: [PlaceholderAPI]
+commands:
+  agui:
+    permission: agui.admin
+    usage: /agui <list|open|inspect|close|stats|reload>
+permissions:
+  agui.admin:
+    default: op
